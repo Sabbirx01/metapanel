@@ -1,9 +1,9 @@
 {
-  "version": "1.3.21",
-  "asset": "Meta_EXE-exe-1.3.21.zip",
+  "version": "1.3.22",
+  "asset": "Meta_EXE-exe-1.3.22.zip",
   "size_mb": 655.9,
-  "url": "https://github.com/Sabbirx01/meta-exe/releases/download/v1.3.21/Meta_EXE-exe-1.3.21.zip",
-  "published": "2026-12-03T18:54:04Z",
+  "url": "https://github.com/Sabbirx01/meta-exe/releases/download/v1.3.22/Meta_EXE-exe-1.3.22.zip",
+  "published": "2026-12-04T10:35:21Z",
   "note": "একই signed ফাইল যা app-এর auto-update ব্যবহার করে",
-  "sha256": "a34b2c7c0e895a68e0b893063a581ace6f77ab74b61b67fbb14f1f4a922ff7db"
+  "sha256": "f3c272fd739a247a88ecd94229fa2a6663b9c2a4e9190a06a7292b4ce14594cf"
 }
